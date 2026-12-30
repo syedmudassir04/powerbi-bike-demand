@@ -1,0 +1,14 @@
+{
+  "name": "Dashboard",
+  "dataColors": [
+    "#087c78",
+    "#fd8a41",
+    "#61a5df",
+    "#d3b051",
+    "#7463ab",
+    "#535965"
+  ],
+  "background": "#ffffff",
+  "foreground": "#20354b",
+  "tableAccent": "#087c78"
+}
